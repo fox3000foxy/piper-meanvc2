@@ -1,0 +1,48 @@
+{
+  "voices": [
+    {
+      "id": "siwis",
+      "name": "Siwis",
+      "gender": "female",
+      "model": "/models/fr_FR-siwis-medium.onnx",
+      "config": "/models/fr_FR-siwis-medium.onnx.json",
+      "speaker": 0,
+      "noise_scale": 0.0,
+      "noise_w_scale": 0.0,
+      "text": "Bonjour. Je teste une voix française claire et naturelle. La musique des mots compte autant que le silence entre eux."
+    },
+    {
+      "id": "jessica",
+      "name": "Jessica",
+      "gender": "female",
+      "model": "/models/fr_FR-upmc-medium.onnx",
+      "config": "/models/fr_FR-upmc-medium.onnx.json",
+      "speaker": 0,
+      "noise_scale": 0.0,
+      "noise_w_scale": 0.0,
+      "text": "Bonjour. Je teste une voix française claire et naturelle. La musique des mots compte autant que le silence entre eux."
+    },
+    {
+      "id": "tom",
+      "name": "Tom",
+      "gender": "male",
+      "model": "/models/fr_FR-tom-medium.onnx",
+      "config": "/models/fr_FR-tom-medium.onnx.json",
+      "speaker": 0,
+      "noise_scale": 0.0,
+      "noise_w_scale": 0.0,
+      "text": "Bonjour. Je teste une voix française claire et naturelle. La musique des mots compte autant que le silence entre eux."
+    },
+    {
+      "id": "pierre",
+      "name": "Pierre",
+      "gender": "male",
+      "model": "/models/fr_FR-upmc-medium.onnx",
+      "config": "/models/fr_FR-upmc-medium.onnx.json",
+      "speaker": 1,
+      "noise_scale": 0.0,
+      "noise_w_scale": 0.0,
+      "text": "Bonjour. Je teste une voix française claire et naturelle. La musique des mots compte autant que le silence entre eux."
+    }
+  ]
+}
